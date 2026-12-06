@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(https://i.imgur.com/bjXXVEJ.jpeg);
+    background-size: 41vw;
+    background-repeat: repeat;
+}
+
+.유월 {
+    min-height: 100vh;
+}
+
+.유월 input {
+    display: none;
+}
+
+.이미지 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+    position: relative;
+}
+
+.이미지 img {
+    display: none;
+    position: absolute;
+    height: 100vh;
+    width: auto;
+    max-width: none;
+    object-fit: contain;
+    flex: 0 0 150px;
+}
+
+.이미지1 {
+    margin-left: 41vw;
+}
+
+.이미지2 {
+    margin-left: 61.8vw;
+}
+
+#img1:checked ~ .이미지 .이미지1,
+#img2:checked ~ .이미지 .이미지2 {
+    display: block;
+}
+
+.hit {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    cursor: pointer;
+}
+
+.hit1 {
+    display: block;
+}
+
+#img1:checked ~ .hit1 {
+    display: none;
+}
+
+#img1:checked ~ .hit2 {
+    display: block;
+}
+
+.hit::after {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    border-radius: 5px;
+    pointer-events: none;
+}
+
+.final-link {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    cursor: pointer;
+}
+
+#img2:checked ~ .hit2 {
+    display: none;
+}
+
+#img2:checked ~ .final-link {
+    display: block;
+}

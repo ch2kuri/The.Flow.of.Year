@@ -1,0 +1,77 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+    text-decoration: none;
+    color: #000000;
+}
+
+ol {
+    list-style: none;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+li {
+    width: 6vw;
+    font-size: 10pt;
+    font-family: serif;
+}
+
+img {
+    width: 6vw;
+    height: auto;
+}
+
+.JAN img:hover {
+    content: url("https://i.imgur.com/pCoWedM.png");
+}
+
+.FEB img:hover {
+    content: url("https://i.imgur.com/guEBhFx.png");
+}
+
+.MAR img:hover {
+    content: url("https://i.imgur.com/SJdnQvD.png");
+}
+
+.APR img:hover {
+    content: url("https://i.imgur.com/pDGsdIA.png");
+}
+
+.MAY img:hover {
+    content: url("https://i.imgur.com/DQMa95Y.png");
+}
+
+.JUN img:hover {
+    content: url("https://i.imgur.com/Ddy3m1S.png");
+}
+
+.JUL img:hover {
+    content: url("https://i.imgur.com/Av3GOJm.png");
+}
+
+.AUG img:hover {
+    content: url("https://i.imgur.com/efK6LqO.png");
+}
+
+.SEP img:hover {
+    content: url("https://i.imgur.com/nsTplZK.png");
+}
+
+.OCT img:hover {
+    content: url("https://i.imgur.com/IGeSIG3.png");
+}
+
+.NOV img:hover {
+    content: url("https://i.imgur.com/vtIBvbV.png");
+}
+
+.DEC img:hover {
+    content: url("https://i.imgur.com/bwGkbDE.png");
+}
