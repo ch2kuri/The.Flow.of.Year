@@ -19,7 +19,6 @@ ol {
 
 li {
     width: 6vw;
-    font-size: 10pt;
     font-family: serif;
 }
 
@@ -74,4 +73,176 @@ img {
 
 .DEC img:hover {
     content: url("https://i.imgur.com/bwGkbDE.png");
+}
+
+@media screen and (max-width: 900px) and (min-width: 601px) {
+
+    ol {
+        list-style: none;
+        margin: 0 auto;
+        padding: 30px 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: 0;
+        width: 100%;
+    }
+
+    li {
+        width: 50vw;
+        margin: 0;
+        padding: 0;
+        font-family: serif;
+        line-height: 0;
+    }
+
+    li a {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    img {
+        display: block;
+        width: 7.5vw;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .JAN img:active {
+        content: url("https://i.imgur.com/pCoWedM.png");
+    }
+    
+    .FEB img:active {
+        content: url("https://i.imgur.com/guEBhFx.png");
+    }
+    
+    .MAR img:active {
+        content: url("https://i.imgur.com/SJdnQvD.png");
+    }
+    
+    .APR img:active {
+        content: url("https://i.imgur.com/pDGsdIA.png");
+    }
+    
+    .MAY img:active {
+        content: url("https://i.imgur.com/DQMa95Y.png");
+    }
+    
+    .JUN img:active {
+        content: url("https://i.imgur.com/Ddy3m1S.png");
+    }
+    
+    .JUL img:active {
+        content: url("https://i.imgur.com/Av3GOJm.png");
+    }
+    
+    .AUG img:active {
+        content: url("https://i.imgur.com/efK6LqO.png");
+    }
+    
+    .SEP img:active {
+        content: url("https://i.imgur.com/nsTplZK.png");
+    }
+    
+    .OCT img:active {
+        content: url("https://i.imgur.com/IGeSIG3.png");
+    }
+    
+    .NOV img:active {
+        content: url("https://i.imgur.com/vtIBvbV.png");
+    }
+    
+    .DEC img:active {
+        content: url("https://i.imgur.com/bwGkbDE.png");
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    ol {
+        list-style: none;
+        margin: 0 auto;
+        padding: 30px 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: 0;
+        width: 100%;
+    }
+
+    li {
+        width: 50vw;
+        margin: 0;
+        padding: 0;
+        font-family: serif;
+        line-height: 0;
+    }
+
+    li a {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    img {
+        display: block;
+        width: 12vw;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .JAN img:active {
+        content: url("https://i.imgur.com/pCoWedM.png");
+    }
+    
+    .FEB img:active {
+        content: url("https://i.imgur.com/guEBhFx.png");
+    }
+    
+    .MAR img:active {
+        content: url("https://i.imgur.com/SJdnQvD.png");
+    }
+    
+    .APR img:active {
+        content: url("https://i.imgur.com/pDGsdIA.png");
+    }
+    
+    .MAY img:active {
+        content: url("https://i.imgur.com/DQMa95Y.png");
+    }
+    
+    .JUN img:active {
+        content: url("https://i.imgur.com/Ddy3m1S.png");
+    }
+    
+    .JUL img:active {
+        content: url("https://i.imgur.com/Av3GOJm.png");
+    }
+    
+    .AUG img:active {
+        content: url("https://i.imgur.com/efK6LqO.png");
+    }
+    
+    .SEP img:active {
+        content: url("https://i.imgur.com/nsTplZK.png");
+    }
+    
+    .OCT img:active {
+        content: url("https://i.imgur.com/IGeSIG3.png");
+    }
+    
+    .NOV img:active {
+        content: url("https://i.imgur.com/vtIBvbV.png");
+    }
+    
+    .DEC img:active {
+        content: url("https://i.imgur.com/bwGkbDE.png");
+    }
+
 }
